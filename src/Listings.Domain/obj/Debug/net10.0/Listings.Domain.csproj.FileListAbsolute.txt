@@ -1,0 +1,11 @@
+C:\Users\khandunge\source\repos\vehicle-marketplace-microservices\src\Listings.Domain\bin\Debug\net10.0\Listings.Domain.deps.json
+C:\Users\khandunge\source\repos\vehicle-marketplace-microservices\src\Listings.Domain\bin\Debug\net10.0\Listings.Domain.dll
+C:\Users\khandunge\source\repos\vehicle-marketplace-microservices\src\Listings.Domain\bin\Debug\net10.0\Listings.Domain.pdb
+C:\Users\khandunge\source\repos\vehicle-marketplace-microservices\src\Listings.Domain\obj\Debug\net10.0\Listings.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\khandunge\source\repos\vehicle-marketplace-microservices\src\Listings.Domain\obj\Debug\net10.0\Listings.Domain.AssemblyInfoInputs.cache
+C:\Users\khandunge\source\repos\vehicle-marketplace-microservices\src\Listings.Domain\obj\Debug\net10.0\Listings.Domain.AssemblyInfo.cs
+C:\Users\khandunge\source\repos\vehicle-marketplace-microservices\src\Listings.Domain\obj\Debug\net10.0\Listings.Domain.csproj.CoreCompileInputs.cache
+C:\Users\khandunge\source\repos\vehicle-marketplace-microservices\src\Listings.Domain\obj\Debug\net10.0\Listings.Domain.dll
+C:\Users\khandunge\source\repos\vehicle-marketplace-microservices\src\Listings.Domain\obj\Debug\net10.0\refint\Listings.Domain.dll
+C:\Users\khandunge\source\repos\vehicle-marketplace-microservices\src\Listings.Domain\obj\Debug\net10.0\Listings.Domain.pdb
+C:\Users\khandunge\source\repos\vehicle-marketplace-microservices\src\Listings.Domain\obj\Debug\net10.0\ref\Listings.Domain.dll

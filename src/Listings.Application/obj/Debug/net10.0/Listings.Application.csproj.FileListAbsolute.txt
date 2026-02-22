@@ -1,0 +1,15 @@
+C:\Users\khandunge\source\repos\vehicle-marketplace-microservices\src\Listings.Application\bin\Debug\net10.0\Listings.Application.deps.json
+C:\Users\khandunge\source\repos\vehicle-marketplace-microservices\src\Listings.Application\bin\Debug\net10.0\Listings.Application.dll
+C:\Users\khandunge\source\repos\vehicle-marketplace-microservices\src\Listings.Application\bin\Debug\net10.0\Listings.Application.pdb
+C:\Users\khandunge\source\repos\vehicle-marketplace-microservices\src\Listings.Application\bin\Debug\net10.0\Listings.Domain.dll
+C:\Users\khandunge\source\repos\vehicle-marketplace-microservices\src\Listings.Application\bin\Debug\net10.0\Listings.Domain.pdb
+C:\Users\khandunge\source\repos\vehicle-marketplace-microservices\src\Listings.Application\obj\Debug\net10.0\Listings.Application.csproj.AssemblyReference.cache
+C:\Users\khandunge\source\repos\vehicle-marketplace-microservices\src\Listings.Application\obj\Debug\net10.0\Listings.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\khandunge\source\repos\vehicle-marketplace-microservices\src\Listings.Application\obj\Debug\net10.0\Listings.Application.AssemblyInfoInputs.cache
+C:\Users\khandunge\source\repos\vehicle-marketplace-microservices\src\Listings.Application\obj\Debug\net10.0\Listings.Application.AssemblyInfo.cs
+C:\Users\khandunge\source\repos\vehicle-marketplace-microservices\src\Listings.Application\obj\Debug\net10.0\Listings.Application.csproj.CoreCompileInputs.cache
+C:\Users\khandunge\source\repos\vehicle-marketplace-microservices\src\Listings.Application\obj\Debug\net10.0\Listings.83C9FCE2.Up2Date
+C:\Users\khandunge\source\repos\vehicle-marketplace-microservices\src\Listings.Application\obj\Debug\net10.0\Listings.Application.dll
+C:\Users\khandunge\source\repos\vehicle-marketplace-microservices\src\Listings.Application\obj\Debug\net10.0\refint\Listings.Application.dll
+C:\Users\khandunge\source\repos\vehicle-marketplace-microservices\src\Listings.Application\obj\Debug\net10.0\Listings.Application.pdb
+C:\Users\khandunge\source\repos\vehicle-marketplace-microservices\src\Listings.Application\obj\Debug\net10.0\ref\Listings.Application.dll

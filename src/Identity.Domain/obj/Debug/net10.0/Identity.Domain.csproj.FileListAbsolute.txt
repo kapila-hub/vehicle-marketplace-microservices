@@ -1,0 +1,11 @@
+C:\Users\khandunge\source\repos\vehicle-marketplace-microservices\src\Identity.Domain\bin\Debug\net10.0\Identity.Domain.deps.json
+C:\Users\khandunge\source\repos\vehicle-marketplace-microservices\src\Identity.Domain\bin\Debug\net10.0\Identity.Domain.dll
+C:\Users\khandunge\source\repos\vehicle-marketplace-microservices\src\Identity.Domain\bin\Debug\net10.0\Identity.Domain.pdb
+C:\Users\khandunge\source\repos\vehicle-marketplace-microservices\src\Identity.Domain\obj\Debug\net10.0\Identity.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\khandunge\source\repos\vehicle-marketplace-microservices\src\Identity.Domain\obj\Debug\net10.0\Identity.Domain.AssemblyInfoInputs.cache
+C:\Users\khandunge\source\repos\vehicle-marketplace-microservices\src\Identity.Domain\obj\Debug\net10.0\Identity.Domain.AssemblyInfo.cs
+C:\Users\khandunge\source\repos\vehicle-marketplace-microservices\src\Identity.Domain\obj\Debug\net10.0\Identity.Domain.csproj.CoreCompileInputs.cache
+C:\Users\khandunge\source\repos\vehicle-marketplace-microservices\src\Identity.Domain\obj\Debug\net10.0\Identity.Domain.dll
+C:\Users\khandunge\source\repos\vehicle-marketplace-microservices\src\Identity.Domain\obj\Debug\net10.0\refint\Identity.Domain.dll
+C:\Users\khandunge\source\repos\vehicle-marketplace-microservices\src\Identity.Domain\obj\Debug\net10.0\Identity.Domain.pdb
+C:\Users\khandunge\source\repos\vehicle-marketplace-microservices\src\Identity.Domain\obj\Debug\net10.0\ref\Identity.Domain.dll

@@ -1,0 +1,17 @@
+C:\Users\khandunge\source\repos\vehicle-marketplace-microservices\src\Listings.Infrastructure\bin\Debug\net10.0\Listings.Infrastructure.deps.json
+C:\Users\khandunge\source\repos\vehicle-marketplace-microservices\src\Listings.Infrastructure\bin\Debug\net10.0\Listings.Infrastructure.dll
+C:\Users\khandunge\source\repos\vehicle-marketplace-microservices\src\Listings.Infrastructure\bin\Debug\net10.0\Listings.Infrastructure.pdb
+C:\Users\khandunge\source\repos\vehicle-marketplace-microservices\src\Listings.Infrastructure\bin\Debug\net10.0\Listings.Application.dll
+C:\Users\khandunge\source\repos\vehicle-marketplace-microservices\src\Listings.Infrastructure\bin\Debug\net10.0\Listings.Domain.dll
+C:\Users\khandunge\source\repos\vehicle-marketplace-microservices\src\Listings.Infrastructure\bin\Debug\net10.0\Listings.Application.pdb
+C:\Users\khandunge\source\repos\vehicle-marketplace-microservices\src\Listings.Infrastructure\bin\Debug\net10.0\Listings.Domain.pdb
+C:\Users\khandunge\source\repos\vehicle-marketplace-microservices\src\Listings.Infrastructure\obj\Debug\net10.0\Listings.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\khandunge\source\repos\vehicle-marketplace-microservices\src\Listings.Infrastructure\obj\Debug\net10.0\Listings.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\khandunge\source\repos\vehicle-marketplace-microservices\src\Listings.Infrastructure\obj\Debug\net10.0\Listings.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\khandunge\source\repos\vehicle-marketplace-microservices\src\Listings.Infrastructure\obj\Debug\net10.0\Listings.Infrastructure.AssemblyInfo.cs
+C:\Users\khandunge\source\repos\vehicle-marketplace-microservices\src\Listings.Infrastructure\obj\Debug\net10.0\Listings.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\khandunge\source\repos\vehicle-marketplace-microservices\src\Listings.Infrastructure\obj\Debug\net10.0\Listings.748043D0.Up2Date
+C:\Users\khandunge\source\repos\vehicle-marketplace-microservices\src\Listings.Infrastructure\obj\Debug\net10.0\Listings.Infrastructure.dll
+C:\Users\khandunge\source\repos\vehicle-marketplace-microservices\src\Listings.Infrastructure\obj\Debug\net10.0\refint\Listings.Infrastructure.dll
+C:\Users\khandunge\source\repos\vehicle-marketplace-microservices\src\Listings.Infrastructure\obj\Debug\net10.0\Listings.Infrastructure.pdb
+C:\Users\khandunge\source\repos\vehicle-marketplace-microservices\src\Listings.Infrastructure\obj\Debug\net10.0\ref\Listings.Infrastructure.dll
