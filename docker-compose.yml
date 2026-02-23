@@ -1,0 +1,162 @@
+# ===========================================
+# Docker Compose Configuration
+# ===========================================
+# IMPORTANT: Create a .env file before running!
+#   cp .env.example .env
+#   Edit .env with your local secrets
+# 
+# For production, use Secret Managers instead:
+#   - AWS Secrets Manager
+#   - Azure Key Vault
+#   - HashiCorp Vault
+# See SECRETS_MANAGEMENT.md for details
+# ===========================================
+
+version: '3.8'
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: vehicle-marketplace-postgres
+    environment:
+      # ⚠️ These values MUST come from .env file
+      # No fallback defaults for security
+      POSTGRES_DB: ${POSTGRES_DB}
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - vehicle-marketplace-network
+
+  redis:
+    image: redis:7-alpine
+    container_name: vehicle-marketplace-redis
+    command: redis-server --maxmemory 256mb --maxmemory-policy allkeys-lru
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - vehicle-marketplace-network
+
+  identity-api:
+    build:
+      context: ./src
+      dockerfile: Identity.Api/Dockerfile
+    container_name: identity-api
+    environment:
+      # ⚠️ All values MUST come from .env file - no insecure fallbacks
+      - ASPNETCORE_ENVIRONMENT=${ASPNETCORE_ENVIRONMENT}
+      - ASPNETCORE_URLS=http://+:8080
+      - ConnectionStrings__DefaultConnection=Host=postgres;Port=5432;Database=${POSTGRES_DB};Username=${POSTGRES_USER};Password=${POSTGRES_PASSWORD}
+      - JWT_ISSUER=${JWT_ISSUER}
+      - JWT_AUDIENCE=${JWT_AUDIENCE}
+      - JWT_SIGNING_KEY=${JWT_SIGNING_KEY}
+      - Cors__AllowedOrigins__0=http://localhost:3000
+      - Cors__AllowedOrigins__1=http://localhost:8080
+    ports:
+      - "5001:8080"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    networks:
+      - vehicle-marketplace-network
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8080/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+
+  listings-api:
+    build:
+      context: ./src
+      dockerfile: Listings.Api/Dockerfile
+    container_name: listings-api
+    environment:
+      # ⚠️ All values MUST come from .env file - no insecure fallbacks
+      - ASPNETCORE_ENVIRONMENT=${ASPNETCORE_ENVIRONMENT}
+      - ASPNETCORE_URLS=http://+:8080
+      - ConnectionStrings__DefaultConnection=Host=postgres;Port=5432;Database=${POSTGRES_DB};Username=${POSTGRES_USER};Password=${POSTGRES_PASSWORD}
+      - ConnectionStrings__Redis=redis:6379
+      - JWT_ISSUER=${JWT_ISSUER}
+      - JWT_AUDIENCE=${JWT_AUDIENCE}
+      - JWT_SIGNING_KEY=${JWT_SIGNING_KEY}
+      - Cors__AllowedOrigins__0=http://localhost:3000
+      - Cors__AllowedOrigins__1=http://localhost:8080
+    ports:
+      - "5002:8080"
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    networks:
+      - vehicle-marketplace-network
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8080/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+
+  gateway:
+    build:
+      context: ./src
+      dockerfile: Gateway/Dockerfile
+    container_name: gateway
+    environment:
+      # ⚠️ All values MUST come from .env file - no insecure fallbacks
+      - ASPNETCORE_ENVIRONMENT=${ASPNETCORE_ENVIRONMENT}
+      - ASPNETCORE_URLS=http://+:8080
+      - ReverseProxy__Clusters__identity-cluster__Destinations__identity-destination__Address=${IDENTITY_SERVICE_URL}
+      - ReverseProxy__Clusters__listings-cluster__Destinations__listings-destination__Address=${LISTINGS_SERVICE_URL}
+      - Cors__AllowedOrigins__0=http://localhost:3000
+    ports:
+      - "8080:8080"
+    depends_on:
+      - identity-api
+      - listings-api
+    networks:
+      - vehicle-marketplace-network
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8080/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: vehicle-marketplace-frontend
+    ports:
+      - "3000:3000"
+    depends_on:
+      - gateway
+    networks:
+      - vehicle-marketplace-network
+    environment:
+      - NODE_ENV=production
+
+networks:
+  vehicle-marketplace-network:
+    driver: bridge
+
+volumes:
+  postgres_data:
+  redis_data:
