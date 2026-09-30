@@ -174,7 +174,7 @@ vehicle-marketplace-microservices/
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/vehicle-marketplace-microservices.git
+   git clone https://github.com/kapila-hub/vehicle-marketplace-microservices.git
    cd vehicle-marketplace-microservices
    ```
 
